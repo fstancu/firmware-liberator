@@ -258,7 +258,6 @@ sensor:
             id(derived_reading).execute(y);
             return y;
         - throttle_average: 5s
-        - delta: 1.0
     voltage:
       name: "Voltage"
       id: voltage
